@@ -1,17 +1,7 @@
 {
- "run_at": "2026-12-05 00:51",
- "data_date": "2026-12-03",
+ "run_at": "2026-12-08 05:42",
+ "data_date": "2026-12-04",
  "watchlist_count": 14,
- "signals": [
-  {
-   "date": "2026-12-03",
-   "code": "3252",
-   "name": "地主",
-   "pattern": "ゴールデンクロス",
-   "close": 2879.0,
-   "volume_ratio": 0.63,
-   "detail": "25日線(2825)が75日線(2820)を上抜け"
-  }
- ],
+ "signals": [],
  "errors": []
 }
